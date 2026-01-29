@@ -1,0 +1,44 @@
+#include<iostream>
+using namespace std;
+/*void swap(int ,int);
+ //swap two variable using reference
+int main()
+{
+        int x=10;
+        int y=20;
+        cout<<"x = "<<x<<"y = "<<y<<endl;
+        swap(x,y);
+        cout<<"x = "<<x<<"y = "<<y<<endl;
+}
+void swap(int &p,int &q)
+{
+        int temp;
+        temp=p;
+        p=q;
+        q=temp;
+}*/
+/*
+//reference pointer
+int main()
+{
+        int x=10;
+        int *p=&x;
+        int *&rp=p;
+
+        cout<<p<<endl;
+        cout<<rp<<endl;
+        cout<<*p<<endl;
+        cout<<*rp<<endl;
+}*/
+/*
+//reference array
+int main()
+{
+        int a[5]={10,20,30,40,50};
+        int (&ra)[5]=a;
+        int i;
+        for(i=0;i<5;i++)
+        {
+                cout<<"ra["<<i<<"]"<<" = "<<ra[i]<<endl;
+        }
+}*/
