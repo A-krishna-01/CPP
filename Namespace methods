@@ -1,0 +1,80 @@
+// namespace can be accessed by 3 ways
+#include<iostream>
+using namespace std;
+// i) qualifiying the namespce name and scop
+/*
+namespace A
+{
+        int x=10;
+        int y=20;
+}
+namespace B
+{
+        int x=30;
+        int y=40;
+}
+int main()
+{
+        cout<<"A::x"<<A::x<<endl;
+        cout<<"A::y"<<A::y<<endl;
+        cout<<"B::x"<<B::x<<endl;
+        cout<<"B::y"<<B::y<<endl;
+}*/
+
+// ii) using directive
+/*
+namespace A
+{
+        int x=10;
+        int y=20;
+}
+namespace B
+{
+        int x=30;
+        int y=40;
+}
+namespace C
+{
+        int x=50;
+        int y=60;
+}
+int main()
+{
+        {
+        using namespace A;
+        cout<<"x = "<<x<<endl;
+        cout<<"y = "<<y<<endl;
+        }
+
+        {
+        using namespace B;
+        cout<<"x = "<<x<<endl;
+        cout<<"y = "<<y<<endl;
+        }
+
+        using namespace C;
+        cout<<"x = "<<x<<endl;
+        cout<<"y = "<<y<<endl;
+        
+}*/
+
+//  iii) using declarative
+namespace A
+{
+        int x=10;
+        int y=20;
+}
+namespace B
+{
+        int x=30;
+        int y=40;
+}
+int main()
+{
+        using A::x;
+        using B::y;
+//      using B::x;  // x is already in the scope 
+        cout<<"x = "<<x<<endl;
+        cout<<"y = "<<y<<endl;
+}
+   
